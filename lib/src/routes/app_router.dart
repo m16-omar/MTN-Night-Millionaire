@@ -63,6 +63,10 @@ class AppRouter {
         builder: (context, state) => GameLobbyScreen(gameId: state.extra as String? ?? ''),
       ),
       GoRoute(
+        path: '/game-results',
+        builder: (context, state) => GameLobbyScreen(gameId: state.extra as String? ?? ''),
+      ),
+      GoRoute(
         path: '/live-game',
         builder: (context, state) => LiveGameScreen(gameId: state.extra as String? ?? ''),
       ),
